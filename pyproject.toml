@@ -9,5 +9,6 @@ dependencies = [
     "minsearch>=0.0.7",
     "openai>=2.2.0",
     "openai-agents>=0.4.1",
+    "pydantic-ai>=1.14.1",
     "requests>=2.32.5",
 ]
